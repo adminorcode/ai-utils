@@ -1,0 +1,25 @@
+---
+description: Organize domain entities and related types by domain responsibility
+globs: "**/*Domain/**/*.cs"
+alwaysApply: false
+---
+
+# Domain entity organization
+
+- Keep persisted domain entities in the solution's designated entity location, commonly `Domain/Entities/`.
+- Group entities by bounded context or business capability when the domain has more than a few concepts.
+- Keep value objects, enums, domain services, and repository abstractions separate from entity classes unless the local architecture explicitly groups them together.
+- Make namespaces reflect the folder and domain organization.
+- When moving types, update references, mappings, tests, and migrations as needed.
+
+Example structure:
+
+```
+Domain/
+├── Entities/
+│   ├── Identity/
+│   └── Orders/
+├── Repositories/
+├── ValueObjects/
+└── Enums/
+```

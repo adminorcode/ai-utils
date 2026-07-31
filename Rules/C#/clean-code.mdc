@@ -1,0 +1,26 @@
+---
+description: Write clear, focused, maintainable C# code
+globs: "**/*.cs"
+alwaysApply: false
+---
+
+# Clean Code for C#
+
+- Keep methods focused on one responsibility. Extract meaningful private methods when a method becomes hard to read or test.
+- Use descriptive names that convey intent; avoid unclear abbreviations except established conventions such as `id` and `ct`.
+- Prefer guard clauses and early returns to deeply nested conditionals.
+- Avoid duplicate business logic. Extract shared behavior when repetition would make future changes inconsistent.
+- Keep classes cohesive; split unrelated responsibilities rather than creating large service classes.
+- Comment the reason for a non-obvious decision, not a restatement of the code.
+- Do not suppress exceptions or warnings without a documented, intentional reason.
+- Respect the solution's nullable, analyzer, formatting, and async conventions.
+
+## Naming examples
+
+```csharp
+// Avoid
+var d = end - start;
+
+// Prefer
+var elapsed = end - start;
+```

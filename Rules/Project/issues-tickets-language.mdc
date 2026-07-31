@@ -1,0 +1,12 @@
+---
+description: Write project-management artifacts in the team's agreed language
+alwaysApply: true
+---
+
+# Language for tickets and project artifacts
+
+- Write issues, tickets, work items, acceptance criteria, and delivery updates in the language agreed by the team.
+- Match the repository's documented language convention when one exists.
+- Keep code identifiers and technical terms consistent with the programming-language and project conventions.
+- When collaborating across languages, use clear wording and preserve product names, API names, and established technical terminology.
+- Do not change the language of existing artifacts merely for consistency unless the task requests it.

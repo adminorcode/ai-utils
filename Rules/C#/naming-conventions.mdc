@@ -1,0 +1,15 @@
+---
+description: Apply consistent, intention-revealing C# naming conventions
+globs: "**/*.cs"
+alwaysApply: false
+---
+
+# C# naming conventions
+
+- Follow standard .NET casing: PascalCase for types, methods, and public members; camelCase for local variables and parameters.
+- Name asynchronous methods with an `Async` suffix.
+- Prefix interfaces with `I` and use singular, descriptive type names.
+- Use accurate, consistent suffixes such as `Request`, `Response`, `Dto`, `Service`, `Repository`, or `Handler` only when they communicate a real role.
+- Name files after their primary type.
+- Avoid domain-specific abbreviations, misspellings, and misleading pluralization.
+- Follow existing repository naming conventions when they intentionally differ from these defaults.

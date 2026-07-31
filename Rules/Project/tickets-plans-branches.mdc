@@ -1,0 +1,39 @@
+---
+description: Padrões reutilizáveis para tickets, planos, branches, pull requests e ClickUp
+alwaysApply: true
+---
+
+# Tickets, planos, branches e Pull Requests
+
+## Rastreabilidade
+
+- Todo trabalho que tiver ticket deve manter vínculo claro entre ticket, plano de implementação, branch, commits e Pull Request.
+- Quando o projeto usar ClickUp, registrar no ticket o link do Pull Request e atualizar o status somente após a entrega correspondente estar concluída.
+- Usar o sistema de tickets adotado pelo projeto; quando não houver ferramenta configurada, manter a rastreabilidade na documentação do repositório.
+
+## Planos
+
+- Quando o projeto usar tickets numerados, usar o mesmo padrão `{numero}-{slug}` para o ticket, a pasta do plano e a branch de trabalho.
+- Exemplo: ticket `52 - Relatório de conversões`, plano `Plans/52-relatorio-conversoes/` e branch `52-relatorio-conversoes`.
+- Ler o plano do ticket antes de implementar e manter seus critérios de aceite, escopo e checkboxes atualizados conforme o trabalho real.
+- O plano pode estar em `Plans/`, `plans/`, `docs/` ou no local definido pelo projeto.
+- Não marcar um item como concluído sem validação correspondente.
+
+## Branches
+
+- Criar uma branch de trabalho por ticket ou unidade de entrega.
+- Quando houver identificador numérico, preferir o formato `{numero}-{slug}`; caso contrário, usar `{tipo}/{slug}` conforme a convenção do repositório.
+- O nome da branch deve permitir localizar o ticket e o plano relacionados e, em trabalho numerado, deve corresponder ao nome da pasta do plano.
+- Não misturar mudanças não relacionadas na mesma branch ou Pull Request.
+
+## Pull Requests e integração
+
+```
+branch de trabalho → Pull Request → branch de integração → release
+```
+
+- Usar a branch de integração definida pelo projeto; não assumir `main`, `master` ou `develop`.
+- O Pull Request deve informar o ticket relacionado, comportamento entregue, validações executadas e limitações conhecidas.
+- Criar PR como draft quando a implementação ainda estiver em andamento ou aguardando validação.
+- Não criar commits, PRs, merges ou alterar o status do ticket sem pedido explícito do usuário ou exigência documentada do fluxo do projeto.
+- Após merge autorizado, atualizar a branch local de integração e concluir o ticket no ClickUp ou ferramenta equivalente.

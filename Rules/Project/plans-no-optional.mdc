@@ -1,0 +1,13 @@
+---
+description: Keep committed scope explicit and distinguish it from proposals
+alwaysApply: true
+---
+
+# Explicit scope in plans and tickets
+
+- A requirement explicitly accepted by the requester is mandatory for the current delivery.
+- Do not label committed acceptance criteria or definition-of-done items as optional.
+- Keep three states distinct: committed scope, out of scope, and proposal pending approval.
+- Record out-of-scope work separately with enough context to revisit it later.
+- Present additional ideas outside the committed plan and wait for explicit approval before treating them as requirements.
+- Mark work complete only when every committed acceptance criterion is met, blocked with a documented reason, or explicitly removed by the requester.

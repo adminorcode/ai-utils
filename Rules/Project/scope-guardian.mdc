@@ -1,0 +1,12 @@
+---
+description: Limit changes to the requested scope and avoid unrelated refactoring
+alwaysApply: true
+---
+
+# Scope guardian
+
+- Change only what is relevant to the current request, plan, or accepted ticket.
+- Do not add opportunistic refactors, features, dependencies, or migrations outside that scope.
+- When an adjacent issue is discovered, report it separately instead of silently expanding the change.
+- For analysis or explanation requests, do not modify files unless implementation is explicitly requested.
+- If a necessary change materially expands scope, explain the dependency and obtain confirmation before proceeding.

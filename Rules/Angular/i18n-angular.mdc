@@ -1,0 +1,20 @@
+---
+description: Keep Angular user-facing text translatable and consistent
+globs: "**/*.{ts,html}"
+alwaysApply: false
+---
+
+# Angular internationalization
+
+- Do not hardcode user-facing copy when the application supports more than one locale.
+- Use the internationalization library and translation-file layout already configured by the project.
+- Reference stable, feature-oriented translation keys instead of duplicating literal strings.
+- Add translations for every supported locale when introducing or changing a key.
+- Use the library's supported API for dynamic messages, errors, labels, and accessibility text.
+- Keep technical identifiers, logs, and internal diagnostics separate from translated user-facing text.
+
+## New or changed UI
+
+- Import or provide the translation capability required by the component according to the project's architecture.
+- Verify the affected screen in at least one non-default locale when localization is enabled.
+- Do not use machine-translated copy without review when product-quality text is required.

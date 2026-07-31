@@ -1,0 +1,25 @@
+---
+description: Baseline project rule for safe, scoped, maintainable delivery
+alwaysApply: true
+---
+
+# Project baseline
+
+Before implementing a change:
+
+1. Read the relevant requirements, plan, and repository guidance.
+2. Identify scope, acceptance criteria, constraints, and validation expectations.
+3. Change only the files necessary for the requested outcome.
+4. Preserve established architecture, dependency boundaries, and public contracts unless the request explicitly changes them.
+
+## Safety and quality
+
+- Do not commit secrets, credentials, tokens, personal data, or generated local configuration.
+- Validate external input and use the platform's recommended authorization, escaping, and persistence APIs.
+- Avoid modifying third-party, generated, or platform-managed source unless the task explicitly requires it.
+- Make user-facing content editable through the product's appropriate content-management mechanism when that is a requirement.
+- Follow the project's supported runtime versions, formatting, and dependency-management conventions.
+
+## Completion
+
+Before declaring work complete, run relevant validation, report files changed, and record known limitations or pending decisions.

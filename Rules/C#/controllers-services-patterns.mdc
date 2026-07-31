@@ -1,0 +1,15 @@
+---
+description: Keep ASP.NET Core endpoints thin and isolate business and persistence concerns
+globs: "**/*Api/**/*.cs"
+alwaysApply: false
+---
+
+# ASP.NET Core endpoint and service patterns
+
+- Controllers and endpoint handlers orchestrate HTTP concerns only: binding, authorization, status codes, and response mapping.
+- Do not inject a database context or execute persistence queries directly in controllers or endpoint handlers.
+- Put business workflows in application services, commands/handlers, or another established application-layer abstraction.
+- Depend on abstractions when the architecture uses them; do not add interfaces solely as ceremony for a private, simple implementation.
+- Keep controllers in the project's established endpoint location and follow its routing conventions.
+- Prefer `StatusCodes` constants or framework result helpers over numeric HTTP status literals.
+- Use runtime environment abstractions for behavior that differs by environment; avoid compile-time directives for runtime configuration.

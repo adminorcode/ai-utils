@@ -1,0 +1,26 @@
+---
+description: Maintainable Angular patterns for components, templates, state, and accessibility
+globs: "**/*.{ts,html,scss,css}"
+alwaysApply: false
+---
+
+# Angular frontend patterns
+
+- Follow the Angular version, project structure, and architectural conventions already present in the application.
+- Prefer standalone components and modern Angular APIs in new code when they are supported by the installed version and consistent with the project.
+- Keep components focused on presentation, user interaction, and light orchestration. Put business logic and HTTP access in services, stores, or handlers.
+- Use clear kebab-case file names and Angular type suffixes such as `.component`, `.service`, `.pipe`, and `.directive`.
+
+## Templates and state
+
+- Keep templates simple; avoid expensive function calls during change detection.
+- Use the project's established reactive pattern: signals, observables, or a state library. Do not mix patterns without a clear boundary.
+- Use the modern control-flow syntax when supported; retain existing syntax for small maintenance changes where conversion adds no value.
+- Ensure manual subscriptions are cleaned up using the project's lifecycle pattern. Prefer template async bindings when appropriate.
+
+## Accessibility and quality
+
+- Give interactive controls an accessible name, predictable keyboard behavior, and visible focus treatment.
+- Keep forms typed and validation feedback accessible when the installed Angular version supports typed forms.
+- Reuse the project's HTTP, authentication, routing, environment, styling, and test conventions.
+- Run the relevant build, lint, and test commands after changing frontend behavior.

@@ -1,0 +1,14 @@
+---
+description: Enforce domain invariants at creation and state transition boundaries
+globs: "**/*Domain/**/*.cs"
+alwaysApply: false
+---
+
+# Domain validation
+
+- Validate domain invariants when an entity or value object is created and whenever its state changes.
+- Use the construction pattern already established by the solution (constructor, factory method, builder, or command handler); do not introduce a pattern solely to satisfy this rule.
+- Reject invalid input before assigning it to entity state.
+- Use clear exception types or result objects consistent with the application's error-handling strategy.
+- Do not leave placeholder validation comments in production code.
+- Keep validation close to the invariant owner; cross-aggregate or infrastructure validation belongs in the appropriate application or infrastructure layer.

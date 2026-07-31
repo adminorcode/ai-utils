@@ -1,0 +1,14 @@
+---
+description: Keep repository contracts consistent and make bulk data operations safe
+globs: "**/*Infrastructure/**/*.cs"
+alwaysApply: false
+---
+
+# Repositories and bulk operations
+
+- Keep repository contracts consistent with the solution's async and cancellation-token conventions.
+- Encapsulate persistence commits behind the established repository or unit-of-work boundary; Application code must not reach into a concrete persistence context.
+- For large updates or deletes, prefer provider-supported set-based operations or bounded batches over loading every record into memory.
+- Confirm transaction, concurrency, timeout, and rollback behavior before implementing a bulk operation.
+- Validate the affected scope and record count, especially for destructive operations.
+- Use ORM or provider APIs appropriate to the installed version; do not assume a particular ORM or version is available.

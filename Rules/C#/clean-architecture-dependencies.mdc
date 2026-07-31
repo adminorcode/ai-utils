@@ -1,0 +1,28 @@
+---
+description: Preserve Clean Architecture dependency direction in .NET applications
+globs: "**/*Application/**/*.cs"
+alwaysApply: false
+---
+
+# Clean Architecture dependencies
+
+The Application layer must not depend on Infrastructure or concrete persistence implementations.
+
+```
+Presentation/API → Application → Domain ← Infrastructure
+```
+
+- Application depends only on Domain and shared abstractions explicitly allowed by the solution.
+- Infrastructure implements interfaces owned by Domain or Application, according to the solution architecture.
+- ORM contexts, database clients, and provider-specific SDKs belong to Infrastructure.
+
+## Implementation guidance
+
+- Depend on repository, gateway, or unit-of-work interfaces rather than a concrete database context.
+- Register concrete implementations at the composition root (for example, API startup).
+- Do not add an Infrastructure project reference to Application.
+
+## Verification
+
+- Application project files contain no reference to Infrastructure.
+- Application source files contain no `using` directive for Infrastructure namespaces.
